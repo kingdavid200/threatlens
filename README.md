@@ -47,7 +47,7 @@ threatlens/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/yourusername/threatlens.git
+git clone https://github.com/kingdavid200/threatlens.git
 cd threatlens
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
